@@ -1,7 +1,6 @@
-package software.ulpgc.kata4.architecture;
+package software.ulpgc.kata5.architecture;
 
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Stream;
